@@ -6,7 +6,7 @@
     {
       "name": "signalshelf",
       "source": "./plugins/signalshelf",
-      "description": "Public social media, Google, review, ad library and brand mention data through 8 SignalShelf MCP connectors, plus research skills.",
+      "description": "Public social media, Google, review, ad library and brand mention data through the SignalShelf MCP server, plus research skills.",
       "category": "data",
       "homepage": "https://signalshelf.dev/docs/mcp"
     }

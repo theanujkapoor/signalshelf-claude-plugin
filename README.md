@@ -10,10 +10,13 @@ local business leads, reviews, ad libraries and brand mentions.
 /plugin install signalshelf@signalshelf
 ```
 
-Then run `/mcp`, pick a SignalShelf server and sign in with your SignalShelf account
+Then run `/mcp`, pick `signalshelf` and sign in with your SignalShelf account
 (Google or email). New accounts get 1,000 free credits. No API key needed.
 
 ## What you get
+
+The plugin adds one server, `signalshelf` (all tools: Claude finds the right operation with
+`signalshelf_capabilities`). Prefer a smaller, focused tool set? Add any of these instead:
 
 | Server | URL | Use it for |
 | --- | --- | --- |
@@ -26,10 +29,10 @@ Then run `/mcp`, pick a SignalShelf server and sign in with your SignalShelf acc
 | signalshelf-mentions | https://signalshelf.dev/mcp/mentions | Brand mentions on Reddit, X, TikTok, Threads, news |
 | signalshelf-social | https://signalshelf.dev/mcp/social | Instagram, TikTok, X, Threads, Facebook, LinkedIn, Reddit, Pinterest, YouTube |
 
-Skills: `signalshelf-api-integration` (add SignalShelf to your app) and
-`signalshelf-creator-research` (sourced creator reports).
+Skills: `signalshelf-api-integration` (add SignalShelf API calls to your own app; that code uses an
+API key from your workspace) and `signalshelf-creator-research` (sourced creator reports).
 
-Only want one server? Add it directly instead of the plugin:
+Add a focused server:
 
 ```
 claude mcp add --transport http signalshelf-leads https://signalshelf.dev/mcp/leads
