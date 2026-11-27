@@ -1,0 +1,11 @@
+{
+  "name": "signalshelf",
+  "displayName": "SignalShelf",
+  "version": "1.0.0",
+  "description": "Public social media, Google Search & Maps, local leads, reviews, ad libraries and brand mentions for Claude Code. Sign in once with your SignalShelf account (1,000 free credits).",
+  "author": { "name": "SignalShelf", "email": "support@signalshelf.dev", "url": "https://signalshelf.dev" },
+  "homepage": "https://signalshelf.dev/docs/mcp",
+  "repository": "https://github.com/theanujkapoor/signalshelf-claude-plugin",
+  "license": "MIT",
+  "keywords": ["social media", "instagram", "tiktok", "google maps", "reviews", "ads", "leads", "mcp"]
+}

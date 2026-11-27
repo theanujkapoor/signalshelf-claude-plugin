@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "signalshelf": {
+      "type": "http",
+      "url": "https://signalshelf.dev/mcp"
+    },
+    "signalshelf-google": {
+      "type": "http",
+      "url": "https://signalshelf.dev/mcp/google"
+    },
+    "signalshelf-leads": {
+      "type": "http",
+      "url": "https://signalshelf.dev/mcp/leads"
+    },
+    "signalshelf-creators": {
+      "type": "http",
+      "url": "https://signalshelf.dev/mcp/creators"
+    },
+    "signalshelf-reviews": {
+      "type": "http",
+      "url": "https://signalshelf.dev/mcp/reviews"
+    },
+    "signalshelf-ads": {
+      "type": "http",
+      "url": "https://signalshelf.dev/mcp/ads"
+    },
+    "signalshelf-mentions": {
+      "type": "http",
+      "url": "https://signalshelf.dev/mcp/mentions"
+    },
+    "signalshelf-social": {
+      "type": "http",
+      "url": "https://signalshelf.dev/mcp/social"
+    }
+  }
+}

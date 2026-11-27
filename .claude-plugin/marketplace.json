@@ -1,0 +1,14 @@
+{
+  "name": "signalshelf",
+  "owner": { "name": "SignalShelf", "email": "support@signalshelf.dev" },
+  "metadata": { "description": "SignalShelf public web data for Claude Code: social media, Google Search & Maps, leads, reviews, ad libraries and brand mentions." },
+  "plugins": [
+    {
+      "name": "signalshelf",
+      "source": "./plugins/signalshelf",
+      "description": "Public social media, Google, review, ad library and brand mention data through 8 SignalShelf MCP connectors, plus research skills.",
+      "category": "data",
+      "homepage": "https://signalshelf.dev/docs/mcp"
+    }
+  ]
+}
